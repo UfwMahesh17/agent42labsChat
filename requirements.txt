@@ -1,0 +1,10 @@
+flask
+flask-cors
+langchain
+chromadb
+cohere
+pypdf2
+python-docx
+fpdf
+torch
+transformers
